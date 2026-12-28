@@ -11,7 +11,7 @@ title: "Aman Choudhri"
         <div class='post-row bg-solid'>
 
         <a href="{{ post.url }}">
-            <img class="thumbnail" src="assets/img/thumbnails/{{ post.thumbnail }}"></img>
+            {% if post.thumbnail %}<img class="thumbnail" src="assets/img/thumbnails/{{ post.thumbnail | uri_escape }}">{% endif %}
         </a>
         <div>
             <div class='info-row'>

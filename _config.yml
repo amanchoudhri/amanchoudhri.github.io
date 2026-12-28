@@ -34,6 +34,19 @@ plugins:
   - jektex
 
 markdown: kramdown
+future: true
+
+# Post math is rendered by _plugins/obsidian.rb (using jektex's KaTeX).
+jektex:
+  ignore: ["feed.xml"]
+
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
+      # Notes are plain text: {{ }} in code or math is not a template.
+      render_with_liquid: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.

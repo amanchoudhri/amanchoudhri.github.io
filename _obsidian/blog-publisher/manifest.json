@@ -1,0 +1,9 @@
+{
+	"id": "blog-publisher",
+	"name": "Blog Publisher",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.7",
+	"description": "Publish a note, as written, to a Jekyll site in a local Git repository.",
+	"author": "Aman Choudhri",
+	"isDesktopOnly": true
+}

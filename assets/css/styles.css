@@ -334,3 +334,10 @@ p {
         background-image: url("/assets/img/line.png");
     }
 }
+
+
+.callout {
+    margin: 1.3rem 0;
+    padding: 0.1rem 1rem;
+    border-left: 3px solid var(--article-link);
+}
